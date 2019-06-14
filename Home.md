@@ -1,8 +1,12 @@
 * The app can be run with standard: mvn spring-boot:run
-* To run with some data: use run_w_bootstrap.sh / .bat
-* To run jacoco test coverage report (.bat only) : jacoco_report.bat
 
-* I'm trying to maintain some velocity while working on the app, but I've got to take breaks for my real job!
+* Spring profile "bootstrap" will load some data
+
+* Can be run by script run_w_bootstrap.sh or run_w_bootstrap.bat (requires mvn registed in PATH env variable)
+
+* To run jacoco test coverage report (.bat only) : jacoco_report.bat (requires mvn registed in PATH env variable)
+
+* I'm trying to maintain some velocity while working on the app, but I've got to take breaks for my real job.
 However I'm tracking the time when I work on the implementation using Issue tracking.
 From time of creation to the time of completion of given issue represents roughly, how long it took me to make
 a feature working.
@@ -39,7 +43,7 @@ Example JSON payload for PUT and POST:
     "surname": "White"
 }
 
-only content-type "application/json" supported (no plaintext)
+* For PUT/POST only content-type "application/json" supported (no plaintext)
 
 * H2 console is available under localhost:8000/uma/h2 (reference application.properties)
 
