@@ -5,4 +5,5 @@ However I'm tracking the time when I work on the implementation using Issue trac
 From time of creation to the time of completion of given issue represents roughly, how long it took me to make
 a feature working.
 
-* Using H2 for now, but might migrate soon to something better
+* Using H2 for now, but might migrate soon to something better. At least I'll attempt to make it file based, not in-mem,
+so that I can test how does the app hold up over time
