@@ -12,9 +12,16 @@ so that I can test how does the app hold up over time
 
 * Employee resource will be accessible under:
   - GET uma/employee - list all
+
+  - GET uma/employee?name=x,y&surname=b,c 
+    -- search for Employee where (name=x or name=y) and (surname=b or surname=c) etc.
+
   - GET uma/employee/123 - list 123 id
+
   - DELETE uma/employee/123 - delete 123 id
+
   - PUT uma/employee/123 - update 123 id
+
   - POST uma/employee - create
   
 So it's not a very mature API considering the REST maturity model guidelines. And PUT will not create new resources on empty ID, I'm limitting creation to POST. I'm also ignoring other HTTP verbs like OPTIONS, TRACE etc., since it's not crucial and time is limited.
