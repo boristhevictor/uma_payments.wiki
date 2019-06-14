@@ -1,6 +1,6 @@
-The app can be run with standard: mvn spring-boot:run
-To run with some data: use run_w_bootstrap.sh / .bat
-To run jacoco test coverage report (.bat only) : jacoco_report.bat
+* The app can be run with standard: mvn spring-boot:run
+* To run with some data: use run_w_bootstrap.sh / .bat
+* To run jacoco test coverage report (.bat only) : jacoco_report.bat
 
 * I'm trying to maintain some velocity while working on the app, but I've got to take breaks for my real job!
 However I'm tracking the time when I work on the implementation using Issue tracking.
